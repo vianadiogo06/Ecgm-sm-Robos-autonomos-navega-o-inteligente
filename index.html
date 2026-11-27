@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Fuga do Laboratório — Phaser v4</title>
+  <style>
+    /* Reset básico para ocupar 100% da janela sem barras de scroll */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #060b19;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      touch-action: none; /* Evita gestos do browser em dispositivos móveis */
+    }
+
+    #game-container {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    canvas {
+      display: block;
+      box-shadow: 0 0 32px rgba(56, 189, 248, 0.22);
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Contentor principal onde o Phaser injeta o elemento <canvas> -->
+  <div id="game-container"></div>
+
+  <!-- Motor Phaser v4.2.1 (fornecido na UC de Sistemas Multimédia) -->
+  <script src="./phaser.min.js"></script>
+
+  <!-- Ponto de entrada da aplicação em ES Modules -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
