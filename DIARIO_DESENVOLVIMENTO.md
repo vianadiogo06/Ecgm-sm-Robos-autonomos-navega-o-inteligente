@@ -205,6 +205,7 @@
 **Solução adotada:**
 - Atualizei os caminhos de som para os nomes reais dos ficheiros.
 - Substituí o ficheiro vazio do motor Phaser por uma versão funcional.
+- Confirmei o pacote oficial e substituí o motor pela versão Phaser 4.2.1.
 - Substituí as quebras malformadas por `\n`.
 
 **Decisões:**
