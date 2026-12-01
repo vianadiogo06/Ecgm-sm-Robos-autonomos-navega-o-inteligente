@@ -76,12 +76,12 @@ export class BootScene extends Phaser.Scene {
         VirtualJoystick.preload(this);
 
         // 3. Pré-carregamento dos efeitos sonoros e música de fundo
-        this.load.audio('pickup', 'assets/audio/pickup.wav');
+        this.load.audio('pickup', 'assets/audio/pickup (1).wav');
         this.load.audio('alert', 'assets/audio/alert.wav');
-        this.load.audio('damage', 'assets/audio/damage.wav');
-        this.load.audio('door_open', 'assets/audio/door_open.wav');
-        this.load.audio('win', 'assets/audio/win.wav');
-        this.load.audio('gameover', 'assets/audio/gameover.wav');
+        this.load.audio('damage', 'assets/audio/damage (1).wav');
+        this.load.audio('door_open', 'assets/audio/door_open (1).wav');
+        this.load.audio('win', 'assets/audio/win (1).wav');
+        this.load.audio('gameover', 'assets/audio/gameover (1).wav');
         this.load.audio('bgm', 'assets/audio/bgm.wav');
     }
 

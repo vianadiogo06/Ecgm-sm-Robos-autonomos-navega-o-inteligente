@@ -74,8 +74,7 @@ export class GameOverScene extends Phaser.Scene {
             `Melhor Pontuação:  ${melhorPontuacao} pts`,
             `Nível Alcançado:   Nível ${this.nivelAlcancado} / 2`,
             `Dificuldade:       ${this.dificuldade}`
-        ].join('
-');
+        ].join('\n');
 
         this.add.text(width / 2, 287, resumo, {
             fontFamily: 'Arial',

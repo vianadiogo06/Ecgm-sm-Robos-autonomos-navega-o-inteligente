@@ -230,8 +230,7 @@ export class MenuScene extends Phaser.Scene {
             '    • ALERTA   : Detetam-te no cone de visão (se não houver paredes).',
             '    • PERSEGUIR: Seguem-te ativamente enquanto mantiverem visão.',
             '    • PROCURAR : Investigam a última posição conhecida e rodam o sensor.'
-        ].join('
-');
+        ].join('\n');
 
         const texto = this.add.text(width / 2 - 275, 148, corpoTexto, {
             fontFamily: 'Arial',
@@ -292,15 +291,12 @@ export class MenuScene extends Phaser.Scene {
 
         let conteudo = '';
         if (lista.length === 0) {
-            conteudo = 'Ainda não existem pontuações registadas.
-Joga uma partida para inaugurar a tabela!';
+            conteudo = 'Ainda não existem pontuações registadas.\nJoga uma partida para inaugurar a tabela!';
         } else {
             conteudo = lista.slice(0, 5).map((item, idx) => {
                 const medalha = ['🥇', '🥈', '🥉', '4.º', '5.º'][idx];
                 return `${medalha}  ${item.pontos} pts   —   ${item.dificuldade}   (${item.data})`;
-            }).join('
-
-');
+            }).join('\n\n');
         }
 
         const texto = this.add.text(width / 2, 275, conteudo, {
