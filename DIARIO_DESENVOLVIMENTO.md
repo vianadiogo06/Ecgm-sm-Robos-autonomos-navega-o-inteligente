@@ -221,4 +221,4 @@ Foi utilizada uma ferramenta de inteligência artificial como apoio ao desenvolv
 - Sugestão de correções para quebras de texto.
 - Verificação da compatibilidade dos ficheiros carregados.
 
-As alterações foram analisadas e aplicadas no projeto, tendo sido testadas em servidor local e no navegador. O aluno continua responsável pela compreensão e explicação de toda a implementação.
+As alterações foram analisadas e aplicadas no projeto, tendo sido testadas em servidor local e no navegador.
