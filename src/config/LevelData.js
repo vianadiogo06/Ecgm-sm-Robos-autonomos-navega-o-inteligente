@@ -174,6 +174,7 @@ export const LEVELS = {
                 waypoints: [
                     { x: 265, y: 505 },
                     { x: 675, y: 505 },
+                    // y=375 deixa a hitbox entre o pilar (termina em 350) e o bloco sul (começa em 405).
                     { x: 675, y: 375 },
                     { x: 265, y: 375 }
                 ]
