@@ -39,7 +39,7 @@ const config = {
     scene: [BootScene, MenuScene, GameScene, GameOverScene],
     scale: {
         mode: Phaser.Scale.FIT,               // Ajusta proporcionalmente a qualquer ecrã
-        autoCenter: Phaser.Scale.CENTER_BOTH  // Centra horizontal e verticalmente
+        autoCenter: Phaser.Scale.NO_CENTER    // O CSS do contentor já centra o canvas
     }
 };
 
