@@ -19,3 +19,7 @@ Depois abrir `http://127.0.0.1:8080/`.
 ## Repositório
 
 https://github.com/vianadiogo06/Ecgm-sm-Robos-autonomos-navega-o-inteligente
+
+## Créditos dos recursos
+
+Os sprites, as imagens do joystick virtual e os ficheiros de áudio incluídos em `assets/` e `src/plugins/assets/` foram gerados com a ferramenta de inteligência artificial **Claude**.

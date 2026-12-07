@@ -215,10 +215,17 @@
 
 ## Utilização de Inteligência Artificial
 
-Foi utilizada uma ferramenta de inteligência artificial como apoio ao desenvolvimento e depuração do trabalho, nomeadamente para:
+Foi utilizada a **Claude**, da Anthropic, como ferramenta de inteligência artificial no desenvolvimento e depuração do trabalho. A Claude foi usada para apoiar:
 - Revisão da sintaxe JavaScript.
 - Identificação de referências a recursos inexistentes.
 - Sugestão de correções para quebras de texto.
 - Verificação da compatibilidade dos ficheiros carregados.
+- A geração dos sprites, das imagens do joystick virtual e dos efeitos sonoros presentes no projeto.
 
 As alterações foram analisadas e aplicadas no projeto, tendo sido testadas em servidor local e no navegador.
+
+### Origem dos recursos multimédia
+
+- Sprites: gerados com Claude e guardados em `assets/sprites/`.
+- Imagens do joystick virtual: geradas com Claude e guardadas em `src/plugins/assets/`.
+- Sons e música: gerados com Claude e guardados em `assets/audio/`.
